@@ -8,6 +8,9 @@ In this work, we consider both types of CNN architectures to reduce the artifact
 # Direct and Skip Architectures.
 
 ![networks](https://user-images.githubusercontent.com/16929158/46287149-82255700-c579-11e8-85e3-40831a2beeaa.jpg)
+![slide1](https://user-images.githubusercontent.com/16929158/46287557-d54bd980-c57a-11e8-887d-a560053c8756.JPG)
+![slide2](https://user-images.githubusercontent.com/16929158/46287559-d7ae3380-c57a-11e8-8f97-b034591a2fe1.JPG)
+
 
 # Network-Keras
 
