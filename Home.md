@@ -7,7 +7,7 @@ In this work, we consider both types of CNN architectures to reduce the artifact
 
 # Direct and Skip Architectures.
 
-![dbsrcnn arct](https://user-images.githubusercontent.com/16929158/45629859-4bd2dc80-ba8f-11e8-82f4-409c28a32777.png)
+![networks](https://user-images.githubusercontent.com/16929158/46287149-82255700-c579-11e8-85e3-40831a2beeaa.jpg)
 
 # Network-Keras
 
