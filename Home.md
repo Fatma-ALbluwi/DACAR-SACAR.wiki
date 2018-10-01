@@ -1,4 +1,4 @@
-# The proposed models DACAR Network/ SACAR Network
+# DACAR Network/ SACAR Network
 
 In this work, we consider both types of CNN architectures to reduce the artifacts (e.g.; blurring, blocking artifacts and ringing artifacts) in JPEG compressed images. We have proposed two CNNs which we refer to as Direct Architecture Compression Artifacts Removal (DA-CAR) network and Skip Architecture Compression Artifacts Removal (SA-CAR).
 
